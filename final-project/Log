@@ -1,0 +1,13 @@
+No extra features
+
+0.444 Regression RMSE
+0.663 Classification RSME
+
+Extra Features
+0.444 Regression RMSE
+0.564 Classification RMSE
+
+K Means 8:
+Extra Features
+0.444 Regression RMSE
+0.536 Classification RMSE
